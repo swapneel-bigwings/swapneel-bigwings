@@ -187,12 +187,6 @@ flowchart LR
   alt="Contribution graph"
 />
 
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=swapneel-bigwings&theme=algolia&no-frame=true&no-bg=true&column=6"
-    alt="GitHub trophies"
-  />
-</p>
 
 ---
 
